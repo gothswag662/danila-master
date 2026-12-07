@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АвтоМиг — Кузовной ремонт и автосервис в Ижевске</title>
+    <meta name="description" content="АвтоМиг на Постольской, 74А в Ижевске: кузовной ремонт, покраска, антикор, ремонт двигателя и КПП, ходовая, шиномонтаж. ★ 4,3 на Яндекс.Картах · 106 оценок">
+    <meta name="theme-color" content="#d32f2f">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%23d32f2f'%3E%3Cpath d='M16 3l8 9v8l-4 4-4-4v-8l8-9z'/%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrapper">
+            <a href="#hero" class="header__logo">Авто<span class="header__logo-accent">Миг</span></a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#services" class="nav__link">Услуги</a></li>
+                    <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <div class="nav__contacts">
+                    <a href="tel:+79048305881" class="nav__phone">+7 (904) 830-58-81</a>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                        <svg class="theme-toggle__icon sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-toggle__icon moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button class="nav__burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню вынесено из шапки, чтобы fixed работал от окна -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <ul class="mobile-menu__list">
+            <li><a href="#services" class="mobile-menu__link">Услуги</a></li>
+            <li><a href="#gallery" class="mobile-menu__link">Галерея</a></li>
+            <li><a href="#reviews" class="mobile-menu__link">Отзывы</a></li>
+            <li><a href="#contacts" class="mobile-menu__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+79048305881" class="mobile-menu__phone">+7 (904) 830-58-81</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__wrapper">
+            <div class="hero__content">
+                <span class="hero__badge">★ 4,3 на Яндекс.Картах · 106 оценок</span>
+                <h1 class="hero__title">Автосервис <br><span class="hero__title-accent">АвтоМиг</span></h1>
+                <p class="hero__subtitle">Кузовной ремонт, покраска, антикор и ремонт двигателя с КПП в Ижевске. Быстро, качественно, можно без записи.</p>
+                <div class="hero__cta">
+                    <a href="#contacts" class="btn btn--primary">Записаться на ремонт</a>
+                    <a href="tel:+79048305881" class="btn btn--outline">Позвонить: +7 (904) 830-58-81</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat"><span class="stat__number">Пн–Сб 08:00–18:00</span><span class="stat__label">Вс — выходной</span></div>
+                    <div class="stat"><span class="stat__number">Постольская, 74А</span><span class="stat__label">Ижевск</span></div>
+                    <div class="stat"><span class="stat__number">51 отзыв</span><span class="stat__label">на Яндекс.Картах</span></div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/img/avtomig-facade.jpg" alt="Автосервис АвтоМиг в Ижевске" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему к нам обращаются</h2>
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l-1.5-5.5A2 2 0 0 1 6.4 9h11.2a2 2 0 0 1 1.9 2.5L18 17"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/><path d="M8 9l1.2-3h5.6L16 9"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Кузовной ремонт и покраска</h3>
+                    <p class="advantage-card__text">Работаем с кузовом, покраской и антикором — официальное направление сервиса.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Быстро ставят на ход</h3>
+                    <p class="advantage-card__text">Клиенты отмечают: за пару часов находят запчасти и возвращают машину в строй.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20"/><circle cx="17" cy="15" r="1.5"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Можно без записи</h3>
+                    <p class="advantage-card__text">Приезжайте — не откажут, примут и отремонтируют. По записи тоже можно.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Помогают с запчастями</h3>
+                    <p class="advantage-card__text">Не только ремонтируют, но и помогают найти и купить нужные детали.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section__title">Наши услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Кузовной ремонт</h3>
+                    <p class="service-card__text">Ремонт арок, вмятин, сколов, устранение рыжиков и коррозии, восстановление геометрии кузова.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Покраска автомобилей</h3>
+                    <p class="service-card__text">Локальная и полная покраска, подбор цвета по коду, покраска бамперов и элементов.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Антикор</h3>
+                    <p class="service-card__text">Антикоррозийная обработка кузова и днища — защита от ржавчины и реагентов.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт двигателя</h3>
+                    <p class="service-card__text">Текущий и капитальный ремонт ДВС, замена ГРМ, расходников и навесного оборудования.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт КПП</h3>
+                    <p class="service-card__text">Ремонт механических и автоматических коробок передач, замена сцепления.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт ходовой части</h3>
+                    <p class="service-card__text">Диагностика и ремонт подвески, шаровых опор, рычагов, стоек и ступиц.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Развал-схождение</h3>
+                    <p class="service-card__text">Регулировка углов установки колёс — ровный руль и точная геометрия.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Шиномонтаж и замена масла</h3>
+                    <p class="service-card__text">Шиномонтаж, балансировка, замена масла для легковых и грузовых авто.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section__title">Галерея работ</h2>
+            <div class="gallery__grid">
+                <div class="gallery-item">
+                    <img src="assets/img/avtomig-facade.jpg" alt="Автосервис АвтоМиг" class="gallery__img">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/avtomig-interior.jpg" alt="Работа в автосервисе АвтоМиг" class="gallery__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <div class="reviews__rating">
+                    <span class="reviews__stars">★★★★☆</span>
+                    <span class="reviews__count">4,3 — Яндекс.Карты · 106 оценок</span>
+                </div>
+                <a href="https://yandex.ru/maps/org/65616825093/" target="_blank" rel="noopener" class="btn btn--outline reviews__all">Все отзывы на Яндексе →</a>
+            </div>
+            <div class="reviews__grid">
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Светлана Боталова</span>
+                        <span class="review-card__date">13 июня 2025</span>
+                    </div>
+                    <p class="review-card__text">«Не первый рвз обращаюсь в сервис. Всегда все делают быстро и качественно. Можно без записи приехать, не откажут, отремонтируют. Люди доброжелательные, отзывчивые. Цена- качество соответствуют. Спасибо, Сергей Геннадьевич!»</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Данил Максимов</span>
+                        <span class="review-card__date">8 января</span>
+                    </div>
+                    <p class="review-card__text">«Отличный автосервис,порвался грм в течении получаса Данил нашел возможность меня отбуксировать,так же помог с покупкой запчастей.В течении двух часов машину поставили на ход.Я остался доволен,рекомендую.Отличный подход у сервиса и мастеров»</p>
+                </article>
+            </div>
+            <p class="reviews__note">Хотите оставить отзыв? Перейдите по ссылке выше — мы будем рады вашему фидбеку.</p>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title">Частые вопросы</h2>
+            <div class="faq__grid">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Когда вы работаете?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Пн–Сб с 08:00 до 18:00. Воскресенье — выходной.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Можно приехать без записи?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Да, можно приехать без записи — не откажут, примут и отремонтируют. Также доступна предварительная запись по телефону +7 (904) 830-58-81.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Делаете ли кузовной ремонт и покраску?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Да, кузовной ремонт, покраска и антикор — основные направления сервиса.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Работаете ли с грузовыми авто?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Да, выполняем замену масла в легковых и грузовых автомобилях.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container contacts__wrapper">
+            <div class="contacts__info">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contact-card">
+                    <span class="contact-card__label">Адрес</span>
+                    <a href="https://yandex.ru/maps/org/65616825093/" target="_blank" rel="noopener" class="contact-card__value">Ижевск, Постольская ул., 74А</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-card__label">Телефон</span>
+                    <a href="tel:+79048305881" class="contact-card__value">+7 (904) 830-58-81</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-card__label">Режим работы</span>
+                    <span class="contact-card__value">Пн–Сб: 08:00–18:00, Вс — выходной</span>
+                </div>
+            </div>
+
+            <div class="contacts__form-wrap">
+                <div class="contact-form">
+                    <h3 class="contact-form__title">Оставьте заявку</h3>
+                    <form id="contactForm" action="https://formspree.io/f/VАШ_ID" method="POST" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="fName">Имя</label>
+                            <input type="text" id="fName" name="name" class="form-input" required placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fPhone">Телефон</label>
+                            <input type="tel" id="fPhone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fCar">Автомобиль</label>
+                            <input type="text" id="fCar" name="car" class="form-input" placeholder="Марка, модель, год">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fMsg">Что нужно сделать?</label>
+                            <textarea id="fMsg" name="message" class="form-textarea" rows="4" placeholder="Например: кузовной ремонт, покраска, диагностика"></textarea>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" name="consent" id="consent" required>
+                            <label for="consent" class="form-label">Я согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full" id="formSubmit">Отправить заявку</button>
+                    </form>
+                    <div id="formSuccess" class="form-success" hidden>
+                        <div class="form-success__icon">✔</div>
+                        <h4>Заявка отправлена!</h4>
+                        <p>Мы свяжемся с вами в ближайшее время.</p>
+                        <button type="button" class="btn btn--outline" id="formReset">Новая заявка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrapper">
+            <div class="footer__brand">
+                <a href="#hero" class="footer__logo">Авто<span class="footer__logo-accent">Миг</span></a>
+                <p class="footer__text">Кузовной ремонт и автосервис в Ижевске — Постольская, 74А</p>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79048305881" class="footer__link">+7 (904) 830-58-81</a>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Автосервис «АвтоМиг». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
