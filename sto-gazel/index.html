@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СТО ГАЗелей — Ремонт ГАЗ и ГАЗель в Ижевске</title>
+    <meta name="description" content="СТО ГАЗелей на Новоажимова, 3Б лит.С в Ижевске: ремонт ГАЗель и Соболь, КПП, передней балки, двигателя, кузовной ремонт после ДТП. ★ 4,3 на Яндекс.Картах · 37 оценок">
+    <meta name="theme-color" content="#d32f2f">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%23d32f2f'%3E%3Cpath d='M16 3l8 9v8l-4 4-4-4v-8l8-9z'/%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrapper">
+            <a href="#hero" class="header__logo">СТО<span class="header__logo-accent">ГАЗелей</span></a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#services" class="nav__link">Услуги</a></li>
+                    <li><a href="#prices" class="nav__link">Цены</a></li>
+                    <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <div class="nav__contacts">
+                    <a href="tel:+79120268366" class="nav__phone">+7 (912) 026-83-66</a>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                        <svg class="theme-toggle__icon sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-toggle__icon moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button class="nav__burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню вынесено из шапки, чтобы fixed работал от окна -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <ul class="mobile-menu__list">
+            <li><a href="#services" class="mobile-menu__link">Услуги</a></li>
+            <li><a href="#prices" class="mobile-menu__link">Цены</a></li>
+            <li><a href="#gallery" class="mobile-menu__link">Галерея</a></li>
+            <li><a href="#reviews" class="mobile-menu__link">Отзывы</a></li>
+            <li><a href="#contacts" class="mobile-menu__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+79120268366" class="mobile-menu__phone">+7 (912) 026-83-66</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__wrapper">
+            <div class="hero__content">
+                <span class="hero__badge">★ 4,3 на Яндекс.Картах · 37 оценок</span>
+                <h1 class="hero__title">СТО <br><span class="hero__title-accent">ГАЗелей</span></h1>
+                <p class="hero__subtitle">Профильный ремонт ГАЗель и Соболь в Ижевске: КПП, передняя балка, двигатель, ходовая и кузовной ремонт после ДТП.</p>
+                <div class="hero__cta">
+                    <a href="#contacts" class="btn btn--primary">Записаться на ремонт</a>
+                    <a href="tel:+79120268366" class="btn btn--outline">Позвонить: +7 (912) 026-83-66</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat"><span class="stat__number">Пн–Вс 09:00–21:00</span><span class="stat__label">Без выходных</span></div>
+                    <div class="stat"><span class="stat__number">Новоажимова, 3Б</span><span class="stat__label">Ижевск, лит. С</span></div>
+                    <div class="stat"><span class="stat__number">Нормочас 1 000–1 500 ₽</span><span class="stat__label">Прозрачные цены</span></div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/img/gazel-facade.jpg" alt="СТО ГАЗелей в Ижевске" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему к нам обращаются</h2>
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l-1.5-5.5A2 2 0 0 1 6.4 9h11.2a2 2 0 0 1 1.9 2.5L18 17"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/><path d="M8 9l1.2-3h5.6L16 9"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Специализация на ГАЗ</h3>
+                    <p class="advantage-card__text">Работаем только с ГАЗель, Соболь и другими автомобилями ГАЗ — знаем эти машины вдоль и поперёк.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Ремонт без замены балки</h3>
+                    <p class="advantage-card__text">Разворачиваем переднюю балку под ремонтный шкворень — без покупки новой детали.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20"/><circle cx="17" cy="15" r="1.5"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Запчасти под заказ</h3>
+                    <p class="advantage-card__text">Подбираем и заказываем нужные детали — или работаем с вашими запчастями.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Быстрый приём</h3>
+                    <p class="advantage-card__text">Можно записаться и приехать в тот же день — нередко берём машину сразу.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section__title">Наши услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт КПП ГАЗель</h3>
+                    <p class="service-card__text">Полный ремонт коробки передач ГАЗель Бизнес и NEXT с заменой изношенных деталей.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт передней балки</h3>
+                    <p class="service-card__text">Восстановление передней балки, в том числе разворот под ремонтный шкворень без замены балки.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт двигателя</h3>
+                    <p class="service-card__text">Текущий и капитальный ремонт ДВС, замена ГРМ, ремонт ГБЦ, замена масла.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Кузовной ремонт после ДТП</h3>
+                    <p class="service-card__text">Восстановление кузова после аварии, рихтовка, покраска, замена элементов.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт ходовой части</h3>
+                    <p class="service-card__text">Замена рессор, амортизаторов, шаровых, шкворней, ступичных подшипников.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Тормозная система</h3>
+                    <p class="service-card__text">Замена колодок, барабанов, дисков, ремонт суппортов, прокачка тормозов.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Карданные валы и мосты</h3>
+                    <p class="service-card__text">Ремонт и балансировка карданных валов, ремонт мостов, замена крестовин.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Выхлопная система</h3>
+                    <p class="service-card__text">Ремонт и замена глушителей, резонаторов, сварочные работы по выхлопу.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Автоэлектрика</h3>
+                    <p class="service-card__text">Ремонт стартеров, генераторов, проводки, диагностика электрооборудования.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Развал-схождение и фаркоп</h3>
+                    <p class="service-card__text">Регулировка углов установки колёс, установка фаркопа и дополнительного оборудования.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prices" id="prices">
+        <div class="container">
+            <h2 class="section__title">Цены на популярные услуги</h2>
+            <div class="prices__grid">
+                <div class="price-card">
+                    <span class="price-card__name">Полный ремонт передней балки ГАЗель Бизнес</span>
+                    <span class="price-card__price">14 000 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Полный ремонт КПП ГАЗель Бизнес / NEXT</span>
+                    <span class="price-card__price">7 000 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Замена масла в двигателе ГАЗель</span>
+                    <span class="price-card__price">1 000 ₽</span>
+                </div>
+            </div>
+            <p class="prices__note">Цены указаны в карточке организации на Яндекс.Картах. Нормочас — 1 000–1 500 ₽. Точную стоимость уточняйте по телефону: +7 (912) 026-83-66</p>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section__title">Галерея работ</h2>
+            <div class="gallery__grid">
+                <div class="gallery-item">
+                    <img src="assets/img/gazel-facade.jpg" alt="СТО ГАЗелей" class="gallery__img">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/gazel-interior.jpg" alt="Ремонт ГАЗель в СТО ГАЗелей" class="gallery__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <div class="reviews__rating">
+                    <span class="reviews__stars">★★★★☆</span>
+                    <span class="reviews__count">4,3 — Яндекс.Карты · 37 оценок</span>
+                </div>
+                <a href="https://yandex.ru/maps/org/180694529355/" target="_blank" rel="noopener" class="btn btn--outline reviews__all">Все отзывы на Яндексе →</a>
+            </div>
+            <div class="reviews__grid">
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Андрей Бегишев</span>
+                        <span class="review-card__date">11 мая 2024</span>
+                    </div>
+                    <p class="review-card__text">«Записался приехал в один день. Помогли решить вопросы с коробкой на соболе. Детали купили сами, перебрали быстро. Хочется отношения к соболю, как к внедорожнику, а не как газельке, хотя это вопрос почти ко всем похожим сервисам»</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Михаил П.</span>
+                        <span class="review-card__date">29 января</span>
+                    </div>
+                    <p class="review-card__text">«Очень все отлично отдавал газель в ремонт после ДТП все сделали качественно красиво рекомендую 👍👍 буду р дальше ездить к ним на обслуживание»</p>
+                </article>
+            </div>
+            <p class="reviews__note">Хотите оставить отзыв? Перейдите по ссылке выше — мы будем рады вашему фидбеку.</p>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title">Частые вопросы</h2>
+            <div class="faq__grid">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Когда вы работаете?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Пн–Вс с 09:00 до 21:00, без выходных.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        С какими машинами работаете?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Специализируемся на автомобилях ГАЗ: ГАЗель Бизнес, NEXT, Соболь и других моделях марки.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Можно ли отремонтировать балку без замены?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Да, есть возможность развернуть балку под ремонтный шкворень без замены самой балки. Полный ремонт передней балки ГАЗель Бизнес — 14 000 ₽.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Сколько стоит ремонт КПП?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Полный ремонт КПП ГАЗель Бизнес / NEXT — 7 000 ₽. Замена масла в двигателе — 1 000 ₽.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Можно ли приехать без записи?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Лучше позвонить по номеру +7 (912) 026-83-66 — подскажем свободное время. Клиенты отмечают, что принимают и в день обращения.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container contacts__wrapper">
+            <div class="contacts__info">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contact-card">
+                    <span class="contact-card__label">Адрес</span>
+                    <a href="https://yandex.ru/maps/org/180694529355/" target="_blank" rel="noopener" class="contact-card__value">Ижевск, ул. Новоажимова, 3Б, лит. С</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-card__label">Телефон</span>
+                    <a href="tel:+79120268366" class="contact-card__value">+7 (912) 026-83-66</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-card__label">Режим работы</span>
+                    <span class="contact-card__value">Пн–Вс: 09:00–21:00, без выходных</span>
+                </div>
+            </div>
+
+            <div class="contacts__form-wrap">
+                <div class="contact-form">
+                    <h3 class="contact-form__title">Оставьте заявку</h3>
+                    <form id="contactForm" action="https://formspree.io/f/VАШ_ID" method="POST" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="fName">Имя</label>
+                            <input type="text" id="fName" name="name" class="form-input" required placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fPhone">Телефон</label>
+                            <input type="tel" id="fPhone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fCar">Автомобиль</label>
+                            <input type="text" id="fCar" name="car" class="form-input" placeholder="Марка, модель, год">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fMsg">Что нужно сделать?</label>
+                            <textarea id="fMsg" name="message" class="form-textarea" rows="4" placeholder="Например: ремонт КПП, балки, кузовной ремонт"></textarea>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" name="consent" id="consent" required>
+                            <label for="consent" class="form-label">Я согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full" id="formSubmit">Отправить заявку</button>
+                    </form>
+                    <div id="formSuccess" class="form-success" hidden>
+                        <div class="form-success__icon">✔</div>
+                        <h4>Заявка отправлена!</h4>
+                        <p>Мы свяжемся с вами в ближайшее время.</p>
+                        <button type="button" class="btn btn--outline" id="formReset">Новая заявка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrapper">
+            <div class="footer__brand">
+                <a href="#hero" class="footer__logo">СТО<span class="footer__logo-accent">ГАЗелей</span></a>
+                <p class="footer__text">Ремонт ГАЗ и ГАЗель в Ижевске — Новоажимова, 3Б, лит. С</p>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79120268366" class="footer__link">+7 (912) 026-83-66</a>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 СТО ГАЗелей. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

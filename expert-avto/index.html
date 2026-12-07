@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭкспертАвто — Автосервис в Ижевске · Хорошее место 2026</title>
+    <meta name="description" content="ЭкспертАвто на Буммашевской, 11Б в Ижевске: сход-развал 3D, ходовая, диагностика, ремонт двигателя и КПП, ТО. ★ 5,0 на Яндекс.Картах · 82 оценки · Хорошее место 2026">
+    <meta name="theme-color" content="#d32f2f">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%23d32f2f'%3E%3Cpath d='M16 3l8 9v8l-4 4-4-4v-8l8-9z'/%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrapper">
+            <a href="#hero" class="header__logo">Эксперт<span class="header__logo-accent">Авто</span></a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#services" class="nav__link">Услуги</a></li>
+                    <li><a href="#prices" class="nav__link">Цены</a></li>
+                    <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <div class="nav__contacts">
+                    <a href="tel:+79501713131" class="nav__phone">+7 (950) 171-31-31</a>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                        <svg class="theme-toggle__icon sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-toggle__icon moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button class="nav__burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню вынесено из шапки, чтобы fixed работал от окна -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <ul class="mobile-menu__list">
+            <li><a href="#services" class="mobile-menu__link">Услуги</a></li>
+            <li><a href="#prices" class="mobile-menu__link">Цены</a></li>
+            <li><a href="#gallery" class="mobile-menu__link">Галерея</a></li>
+            <li><a href="#reviews" class="mobile-menu__link">Отзывы</a></li>
+            <li><a href="#contacts" class="mobile-menu__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+79501713131" class="mobile-menu__phone">+7 (950) 171-31-31</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__wrapper">
+            <div class="hero__content">
+                <span class="hero__badge">★ 5,0 на Яндекс.Картах · 82 оценки · Хорошее место 2026</span>
+                <h1 class="hero__title">Автосервис <br><span class="hero__title-accent">ЭкспертАвто</span></h1>
+                <p class="hero__subtitle">Сход-развал 3D, ремонт ходовой, диагностика, двигатель и КПП в Ижевске. Сервис с наградой «Хорошее место 2026».</p>
+                <div class="hero__cta">
+                    <a href="#contacts" class="btn btn--primary">Записаться на ремонт</a>
+                    <a href="tel:+79501713131" class="btn btn--outline">Позвонить: +7 (950) 171-31-31</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat"><span class="stat__number">Пн–Пт 09:00–18:00</span><span class="stat__label">Сб–Вс 10:00–18:00</span></div>
+                    <div class="stat"><span class="stat__number">Буммашевская, 11Б</span><span class="stat__label">Ижевск, этаж 2</span></div>
+                    <div class="stat"><span class="stat__number">Хорошее место 2026</span><span class="stat__label">Награда Яндекс.Карт</span></div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/img/expertavto-facade.jpg" alt="Автосервис ЭкспертАвто в Ижевске" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему к нам обращаются</h2>
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l-1.5-5.5A2 2 0 0 1 6.4 9h11.2a2 2 0 0 1 1.9 2.5L18 17"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/><path d="M8 9l1.2-3h5.6L16 9"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">5,0 на Яндекс.Картах</h3>
+                    <p class="advantage-card__text">82 оценки и 76 отзывов. Награда «Хорошее место 2026».</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">100% по ремонту ходовой</h3>
+                    <p class="advantage-card__text">16 отзывов о ремонте ходовой — все положительные.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20"/><circle cx="17" cy="15" r="1.5"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Делают день в день</h3>
+                    <p class="advantage-card__text">Клиенты отмечают: берутся за работу сразу и отдают машину в тот же день.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    </div>
+                    <h3 class="advantage-card__title">Комфортная клиентская зона</h3>
+                    <p class="advantage-card__text">Удобная парковка, чистая зона ожидания и вежливые сотрудники.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section__title">Наши услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Сход-развал 3D</h3>
+                    <p class="service-card__text">Регулировка углов установки колёс на 3D-стенде — точная геометрия и ровный руль.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт ходовой части</h3>
+                    <p class="service-card__text">Замена амортизаторов, рычагов, шаровых опор, ступичных подшипников, стоек стабилизатора.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Диагностика</h3>
+                    <p class="service-card__text">Диагностика ходовой, ЭБУ, эндоскопия двигателя, осмотр камеры сгорания и клапанов.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Техническое обслуживание</h3>
+                    <p class="service-card__text">Плановое ТО, замена масла, в том числе масла АКПП, замена фильтров и расходников.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт двигателя</h3>
+                    <p class="service-card__text">Текущий и капитальный ремонт ДВС, ремонт ГБЦ, раскоксовка, замена ГРМ.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Ремонт КПП и РКПП</h3>
+                    <p class="service-card__text">Ремонт коробок передач, раздаточных коробок, замена сцепления.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Тормозная система</h3>
+                    <p class="service-card__text">Замена колодок и дисков, ремонт суппортов, прокачка тормозов.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Автоэлектрика</h3>
+                    <p class="service-card__text">Ремонт стартеров, генераторов, проводки и электроники автомобиля.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Выхлоп и кондиционеры</h3>
+                    <p class="service-card__text">Ремонт выхлопной системы, заправка и ремонт автокондиционера, промывка инжектора.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Сварочные работы</h3>
+                    <p class="service-card__text">Сварка кузовных элементов и ремонт выхлопа, восстановление вмятин без покраски.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prices" id="prices">
+        <div class="container">
+            <h2 class="section__title">Цены на популярные услуги</h2>
+            <div class="prices__grid">
+                <div class="price-card">
+                    <span class="price-card__name">Сход-развал 3D</span>
+                    <span class="price-card__price">1 500 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Диагностика ходовой части</span>
+                    <span class="price-card__price">500 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Диагностика ЭБУ</span>
+                    <span class="price-card__price">900 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Замена стоек амортизатора</span>
+                    <span class="price-card__price">1 500 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Замена рычагов подвески</span>
+                    <span class="price-card__price">1 000 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Замена ступичных подшипников</span>
+                    <span class="price-card__price">1 500 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Замена тормозных колодок</span>
+                    <span class="price-card__price">1 000 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Техническое обслуживание</span>
+                    <span class="price-card__price">500 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Замена масла АКПП</span>
+                    <span class="price-card__price">3 500 ₽</span>
+                </div>
+                <div class="price-card">
+                    <span class="price-card__name">Сварочные работы по кузову</span>
+                    <span class="price-card__price">1 500 ₽</span>
+                </div>
+            </div>
+            <p class="prices__note">Цены указаны в витрине организации на Яндекс.Картах. Итоговую стоимость уточняйте по телефону: +7 (950) 171-31-31</p>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section__title">Галерея работ</h2>
+            <div class="gallery__grid">
+                <div class="gallery-item">
+                    <img src="assets/img/expertavto-facade.jpg" alt="Автосервис ЭкспертАвто" class="gallery__img">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/expertavto-interior.jpg" alt="Работа в автосервисе ЭкспертАвто" class="gallery__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <div class="reviews__rating">
+                    <span class="reviews__stars">★★★★★</span>
+                    <span class="reviews__count">5,0 — Яндекс.Карты · 82 оценки</span>
+                </div>
+                <a href="https://yandex.ru/maps/org/66583015479/" target="_blank" rel="noopener" class="btn btn--outline reviews__all">Все отзывы на Яндексе →</a>
+            </div>
+            <div class="reviews__grid">
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Анна</span>
+                        <span class="review-card__date">18 ноября</span>
+                    </div>
+                    <p class="review-card__text">«Обращались в данный сервис за ремонтом вмятин на кузове автомобиля, без покраски. Были мелкие вмятины по всей крыше и капоту, следы града. Сделали аккуратное восстановление кузова, все неровности убраны. Главное условие — сохранение заводской краски и покрытия — выполнено полностью, перекрашивать ничего не пришлось. Быстрое выполнение работы, машину вернули через 5 часов. Также порадовало приятное общение и объяснение процесса. Мастер показал на схеме, где будет работать инструментом, ответил на все вопросы по технологии. Работа выполнена отлично. Работой сервиса довольны. Рекомендуем!»</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Мария Проскурякова</span>
+                        <span class="review-card__date">11 августа</span>
+                    </div>
+                    <p class="review-card__text">«Очень хороший сервис. Приезжала из другого города на обслуживание автомобиля. Всё сделали быстро, качественно. Очень порадовала удобная парковка и комфортная клиентская зона. Сотрудники очень вежливые, всё понятно объяснили. Когда в следующий раз буду в Ижевске, обязательно обращусь к этим ребятам».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Павел О.</span>
+                        <span class="review-card__date">25 июня</span>
+                    </div>
+                    <p class="review-card__text">«Нужно было поменять рулевые тяги с рулевыми наконечниками и сделать развал схождение, сделали день в день. Быстро, не так дорого и качественно. Место показалось цивильным и чистеньким. Советую»</p>
+                </article>
+            </div>
+            <p class="reviews__note">Хотите оставить отзыв? Перейдите по ссылке выше — мы будем рады вашему фидбеку.</p>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title">Частые вопросы</h2>
+            <div class="faq__grid">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Когда вы работаете?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Пн–Пт с 09:00 до 18:00, Сб–Вс с 10:00 до 18:00.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Как вас найти?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Буммашевская, 11Б, вход с левой стороны здания. Зона приёмки автомобиля находится на втором этаже.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Делаете ли развал-схождение?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Да, на 3D-стенде. Стоимость сход-развала — 1 500 ₽.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Можно ли приехать с собакой?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Да, посещение с животными разрешено — со всеми животными.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Как оплатить?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Наличными, картой, по QR-коду, через СБП, банковским переводом. Возможна предоплата и постоплата.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container contacts__wrapper">
+            <div class="contacts__info">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contact-card">
+                    <span class="contact-card__label">Адрес</span>
+                    <a href="https://yandex.ru/maps/org/66583015479/" target="_blank" rel="noopener" class="contact-card__value">Ижевск, Буммашевская ул., 11Б, этаж 2, вход с левой стороны</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-card__label">Телефон</span>
+                    <a href="tel:+79501713131" class="contact-card__value">+7 (950) 171-31-31</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-card__label">Режим работы</span>
+                    <span class="contact-card__value">Пн–Пт: 09:00–18:00, Сб–Вс: 10:00–18:00</span>
+                </div>
+            </div>
+
+            <div class="contacts__form-wrap">
+                <div class="contact-form">
+                    <h3 class="contact-form__title">Оставьте заявку</h3>
+                    <form id="contactForm" action="https://formspree.io/f/VАШ_ID" method="POST" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="fName">Имя</label>
+                            <input type="text" id="fName" name="name" class="form-input" required placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fPhone">Телефон</label>
+                            <input type="tel" id="fPhone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fCar">Автомобиль</label>
+                            <input type="text" id="fCar" name="car" class="form-input" placeholder="Марка, модель, год">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fMsg">Что нужно сделать?</label>
+                            <textarea id="fMsg" name="message" class="form-textarea" rows="4" placeholder="Например: сход-развал, диагностика, ремонт ходовой"></textarea>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" name="consent" id="consent" required>
+                            <label for="consent" class="form-label">Я согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full" id="formSubmit">Отправить заявку</button>
+                    </form>
+                    <div id="formSuccess" class="form-success" hidden>
+                        <div class="form-success__icon">✔</div>
+                        <h4>Заявка отправлена!</h4>
+                        <p>Мы свяжемся с вами в ближайшее время.</p>
+                        <button type="button" class="btn btn--outline" id="formReset">Новая заявка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrapper">
+            <div class="footer__brand">
+                <a href="#hero" class="footer__logo">Эксперт<span class="footer__logo-accent">Авто</span></a>
+                <p class="footer__text">Автосервис в Ижевске — Буммашевская, 11Б</p>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79501713131" class="footer__link">+7 (950) 171-31-31</a>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Автосервис «ЭкспертАвто». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
